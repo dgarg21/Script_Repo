@@ -1,0 +1,13 @@
+2025-08-16 01:49:18.442 INFO [main] Processing request for agentInteraction_id: 44e74f84-c7b8-4955-ae28-3f5b55f56299
+2025-08-16 01:49:18.443 DEBUG [worker-1] Initializing connection pool
+2025-08-16 01:49:18.445 INFO [worker-1] Events sent PS_LOCK_CAPACITY for agentInteraction_id: 44e74f84-c7b8-4955-ae28-3f5b55f56299
+2025-08-16 01:49:18.446 DEBUG [worker-2] Processing another request
+2025-08-16 01:49:18.447 INFO [main] Request completed successfully
+2025-08-16 01:49:19.001 INFO [worker-3] Processing request for agentInteraction_id: 55e85f95-d8c9-5066-bf39-4g6c66g67300
+2025-08-16 01:49:19.002 INFO [worker-3] Events sent USER_LOGIN for agentInteraction_id: 55e85f95-d8c9-5066-bf39-4g6c66g67300
+2025-08-16 01:49:19.100 WARN [monitor] High memory usage detected
+2025-08-16 01:49:19.200 INFO [worker-1] Events sent DATA_SYNC_COMPLETE for agentInteraction_id: 44e74f84-c7b8-4955-ae28-3f5b55f56299
+2025-08-16 01:49:19.300 ERROR [worker-2] Connection timeout
+2025-08-16 01:49:19.400 INFO [worker-1] agentInteraction_id: 44e74f84-c7b8-4955-ae28-3f5b55f56299 - Events sent CACHE_REFRESH
+[2025-08-16 01:49:19.500] INFO Application shutdown initiated
+[2025-08-16 01:49:19.600] INFO Events sent SHUTDOWN_COMPLETE for agentInteraction_id: 44e74f84-c7b8-4955-ae28-3f5b55f56299

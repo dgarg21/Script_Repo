@@ -1,0 +1,6 @@
+2025-08-16T12:00:00.000 [INFO] Starting process for agentInteraction_id: custom-test-id-999
+2025-08-16T12:00:01.111 [DEBUG] Events sent INITIALIZATION_COMPLETE agentInteraction_id: custom-test-id-999
+[2025-08-16 12:00:02.222] Events sent CACHE_WARMED for agentInteraction_id: custom-test-id-999
+2025-08-16 12:00:03.333 ERROR Failed to process request
+2025-08-16 12:00:04.444 INFO agentInteraction_id: custom-test-id-999 - Events sent ERROR_RECOVERED
+2025-08-16T12:00:05.555Z Events sent PROCESS_COMPLETE | agentInteraction_id: custom-test-id-999
